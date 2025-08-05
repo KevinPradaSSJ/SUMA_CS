@@ -1,0 +1,11 @@
+C:\Users\Kevin Prada\source\repos\SUMA_CS\bin\Debug\SUMA_CS.exe.config
+C:\Users\Kevin Prada\source\repos\SUMA_CS\bin\Debug\SUMA_CS.exe
+C:\Users\Kevin Prada\source\repos\SUMA_CS\bin\Debug\SUMA_CS.pdb
+C:\Users\Kevin Prada\source\repos\SUMA_CS\obj\Debug\SUMA_CS.csproj.AssemblyReference.cache
+C:\Users\Kevin Prada\source\repos\SUMA_CS\obj\Debug\SUMA_CS.Properties.Resources.resources
+C:\Users\Kevin Prada\source\repos\SUMA_CS\obj\Debug\SUMA_CS.csproj.GenerateResource.cache
+C:\Users\Kevin Prada\source\repos\SUMA_CS\obj\Debug\SUMA_CS.csproj.CoreCompileInputs.cache
+C:\Users\Kevin Prada\source\repos\SUMA_CS\obj\Debug\SUMA_CS.exe
+C:\Users\Kevin Prada\source\repos\SUMA_CS\obj\Debug\SUMA_CS.pdb
+C:\Users\Kevin Prada\source\repos\SUMA_CS\obj\Debug\SUMA_CS.exe.config
+C:\Users\Kevin Prada\source\repos\SUMA_CS\obj\Debug\SUMA_CS.SUMADOR.resources
